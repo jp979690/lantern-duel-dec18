@@ -1,4 +1,5 @@
 // Lantern Duel entry program (Node 22, standard library only).
+// Revision: card pool widened and screenshots retaken before submission.
 // The game itself is the static site under game/ (open game/index.html in a
 // desktop browser; it makes no network requests).  This program hands the
 // entry in: it copies game/ and screenshots/ to /output and writes
